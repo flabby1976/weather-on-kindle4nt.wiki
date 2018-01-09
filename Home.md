@@ -1,3 +1,3 @@
 Welcome to the weather-on-kindle4nt wiki!
 
-![try](https://github.com/flabby1976/weather-on-kindle4nt/blob/master/weather/img/please-wait.png)
+![screenshot](https://github.com/flabby1976/weather-on-kindle4nt/blob/master/doc/IMG_20180108_185545805.jpg)
